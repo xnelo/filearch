@@ -2,11 +2,13 @@ package com.xnelo.filearch.restapi.api.contracts;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
 import com.xnelo.filearch.common.model.StorageType;
+import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Getter;
 
 @Builder
 @Getter
+@AllArgsConstructor
 public class FileContract {
   @JsonProperty("id")
   private final Long id;

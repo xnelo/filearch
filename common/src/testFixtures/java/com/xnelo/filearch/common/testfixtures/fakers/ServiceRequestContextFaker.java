@@ -1,12 +1,12 @@
 package com.xnelo.filearch.common.testfixtures.fakers;
 
-import com.github.javafaker.Faker;
 import com.xnelo.filearch.common.model.ActionType;
 import com.xnelo.filearch.common.model.ResourceType;
 import com.xnelo.filearch.common.model.User;
 import com.xnelo.filearch.common.service.context.ServiceRequestContext;
 import com.xnelo.filearch.common.service.context.ServiceRequestContextImpl;
 import com.xnelo.filearch.common.usertoken.UserToken;
+import net.datafaker.Faker;
 
 public class ServiceRequestContextFaker {
   private static final Faker faker = new Faker();
@@ -34,8 +34,8 @@ public class ServiceRequestContextFaker {
   public static ServiceRequestContext generateInstance(
       final UserToken userToken, final User user, final Long groupId) {
     return ServiceRequestContextImpl.builder()
-        .resourceType(faker.options().option(ResourceType.class))
-        .actionType(faker.options().option(ActionType.class))
+        .resourceType(faker.selection().oneOf(ResourceType.class))
+        .actionType(faker.selection().oneOf(ActionType.class))
         .userToken(userToken)
         .user(user)
         .groupId(groupId)

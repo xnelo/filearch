@@ -29,9 +29,7 @@ dependencies {
     testFixturesImplementation("org.eclipse.microprofile.jwt:microprofile-jwt-auth-api:2.1")
     testFixturesImplementation("org.jooq:jooq:${JOOQ_VERSION}")
     testFixturesImplementation(project(":jooq"))
-    testFixturesImplementation('com.github.javafaker:javafaker:1.0.2') {
-        exclude group: 'org.yaml', module: 'snakeyaml'
-    }
+    testFixturesImplementation('net.datafaker:datafaker:3.0.0')
 }
 
 compileJava {

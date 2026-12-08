@@ -1,8 +1,8 @@
 package com.xnelo.filearch.common.testfixtures.fakers;
 
-import com.github.javafaker.Faker;
 import com.xnelo.filearch.common.model.User;
 import com.xnelo.filearch.common.usertoken.UserToken;
+import net.datafaker.Faker;
 
 public class UserFaker {
   private static final Faker faker = new Faker();
@@ -23,7 +23,7 @@ public class UserFaker {
     return User.builder()
         .id(faker.random().nextLong())
         .externalId(faker.bothify("??#FVW##?#"))
-        .username(faker.name().username())
+        .username(faker.credentials().username())
         .firstName(faker.name().firstName())
         .lastName(faker.name().lastName())
         .email(faker.internet().emailAddress())

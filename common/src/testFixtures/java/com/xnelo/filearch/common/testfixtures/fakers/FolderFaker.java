@@ -1,7 +1,7 @@
 package com.xnelo.filearch.common.testfixtures.fakers;
 
-import com.github.javafaker.Faker;
 import com.xnelo.filearch.common.model.Folder;
+import net.datafaker.Faker;
 
 public class FolderFaker {
   private static final Faker faker = new Faker();
