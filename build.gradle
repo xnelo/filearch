@@ -20,7 +20,7 @@ allprojects {
     spotless {
         java {
             target("src/*/java/**/*.java")
-            googleJavaFormat("1.25.2")
+            googleJavaFormat("1.36.1")
             removeUnusedImports()
             //toggleOffOn()
             //targetExclude("**/api/contracts/*.java")
@@ -36,8 +36,8 @@ allprojects {
     }
 
     java {
-        sourceCompatibility = JavaVersion.VERSION_21
-        targetCompatibility = JavaVersion.VERSION_21
+        sourceCompatibility = JavaVersion.VERSION_25
+        targetCompatibility = JavaVersion.VERSION_25
     }
 
     compileJava {

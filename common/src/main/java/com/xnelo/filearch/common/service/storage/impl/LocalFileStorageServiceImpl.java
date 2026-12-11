@@ -3,10 +3,11 @@ package com.xnelo.filearch.common.service.storage.impl;
 import com.xnelo.filearch.common.model.ErrorCode;
 import com.xnelo.filearch.common.model.StorageType;
 import com.xnelo.filearch.common.service.storage.StorageService;
-import io.quarkus.arc.DefaultBean;
 import io.quarkus.logging.Log;
 import io.smallrye.mutiny.Uni;
+import jakarta.annotation.Priority;
 import jakarta.enterprise.context.ApplicationScoped;
+import jakarta.enterprise.inject.Reserve;
 import java.io.IOException;
 import java.io.InputStream;
 import java.nio.file.Files;
@@ -15,7 +16,8 @@ import java.util.List;
 import org.eclipse.microprofile.config.inject.ConfigProperty;
 import org.jboss.resteasy.reactive.multipart.FileUpload;
 
-@DefaultBean
+@Reserve
+@Priority(0)
 @ApplicationScoped
 public class LocalFileStorageServiceImpl implements StorageService {
   @ConfigProperty(

@@ -9,7 +9,7 @@ A file archiving application that allows tagging and searching.
       2) Open the `filearch-db-migration/flyway.toml` project file.
       3) Connect to database `Xnelo Media DB`
       4) click `Run Migrate` button
-   2) Command-line~~~~
+   2) Command-line
       1) TODO
 3) Update JOOQ project
    1) cd into jooq folder
